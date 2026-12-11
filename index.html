@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بيانات التواصل والروابط الرسمية - BADR GROUP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --overlay-top: rgba(12, 18, 34, 0.72);
+      --overlay-bottom: rgba(15, 23, 42, 0.84);
+      --card-bg: rgba(20, 29, 48, 0.86);
+      --card-border: rgba(255, 255, 255, 0.16);
+      --text-main: #f8fafc;
+      --text-muted: #cbd5e1;
+      --whatsapp: #25d366;
+      --facebook: #1877f2;
+      --phone: #38bdf8;
+      --transfer: #f59e0b;
+      --tiktok: #ec4899;
+      --map: #10b981;
+      --btn-bg: rgba(11, 17, 32, 0.82);
+      --btn-hover: rgba(30, 41, 59, 0.96);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Cairo", sans-serif;
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 28px 16px 56px;
+      position: relative;
+      background-color: #0f172a;
+      /* خلفية ملابس كاجوال أطفال بنمط هندسي ودافئ مع طبقة تظليل لقراءة مريحة */
+      background-image:
+        linear-gradient(160deg, var(--overlay-top) 0%, var(--overlay-bottom) 100%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3C!-- تي شيرت كاجوال --%3E%3Cpath d='M36 32 L50 22 L62 28 L74 22 L88 32 L80 46 L74 42 L74 72 L42 72 L42 42 L36 46 Z' stroke='%2338bdf8' stroke-opacity='0.34' stroke-width='2.4' fill='%2338bdf8' fill-opacity='0.07'/%3E%3C!-- هودي / سويت شيرت --%3E%3Cpath d='M132 30 L146 20 Q158 28 170 20 L184 30 L176 45 L170 41 L170 72 L138 72 L138 41 L132 45 Z' stroke='%23f472b6' stroke-opacity='0.34' stroke-width='2.4' fill='%23f472b6' fill-opacity='0.07'/%3E%3Cpath d='M150 24 Q158 34 166 24' stroke='%23f472b6' stroke-opacity='0.34' stroke-width='2'/%3E%3C!-- بنطلون جينز كاجوال --%3E%3Cpath d='M42 118 L76 118 L80 176 L62 176 L59 142 L56 176 L38 176 Z' stroke='%2310b981' stroke-opacity='0.34' stroke-width='2.4' fill='%2310b981' fill-opacity='0.07'/%3E%3Cline x1='59' y1='118' x2='59' y2='134' stroke='%2310b981' stroke-opacity='0.34' stroke-width='2'/%3E%3C!-- شورت أطفال كاجوال --%3E%3Cpath d='M134 124 L176 124 L180 162 L159 162 L155 144 L151 162 L130 162 Z' stroke='%23f59e0b' stroke-opacity='0.34' stroke-width='2.4' fill='%23f59e0b' fill-opacity='0.07'/%3E%3C!-- لمسات أزرار ونجوم صغيرة --%3E%3Ccircle cx='112' cy='52' r='4' stroke='%23facc15' stroke-opacity='0.32' stroke-width='2'/%3E%3Ccircle cx='112' cy='150' r='4' stroke='%2360a5fa' stroke-opacity='0.32' stroke-width='2'/%3E%3Cpath d='M104 98 L108 106 L117 107 L110 113 L112 122 L104 117 L96 122 L98 113 L91 107 L100 106 Z' stroke='%23fb7185' stroke-opacity='0.28' stroke-width='1.8'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: cover, 220px 220px;
+      background-position: center, top left;
+      background-attachment: fixed;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 540px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 26px 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(14px);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.16);
+      color: var(--phone);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .section {
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      padding-right: 4px;
+    }
+
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 16px;
+      background: var(--btn-bg);
+      border: 1px solid var(--card-border);
+      color: var(--text-main);
+      text-decoration: none;
+      transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease;
+    }
+
+    .link-btn:hover {
+      transform: translateY(-2px);
+      background: var(--btn-hover);
+      border-color: rgba(255, 255, 255, 0.26);
+    }
+
+    .btn-main {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .icon-box {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      flex-shrink: 0;
+      font-weight: 700;
+    }
+
+    .icon-phone {
+      background: rgba(56, 189, 248, 0.16);
+      color: var(--phone);
+    }
+
+    .icon-transfer {
+      background: rgba(245, 158, 11, 0.16);
+      color: var(--transfer);
+    }
+
+    .icon-wa {
+      background: rgba(37, 211, 102, 0.16);
+      color: var(--whatsapp);
+    }
+
+    .icon-fb {
+      background: rgba(24, 119, 242, 0.18);
+      color: #60a5fa;
+    }
+
+    .icon-tiktok {
+      background: rgba(236, 72, 153, 0.18);
+      color: #f472b6;
+    }
+
+    .icon-map {
+      background: rgba(16, 185, 129, 0.18);
+      color: var(--map);
+    }
+
+    .btn-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .btn-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .btn-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      direction: ltr;
+      text-align: right;
+      unicode-bidi: plaintext;
+    }
+
+    .btn-sub-rtl {
+      font-size: 12px;
+      color: var(--text-muted);
+      text-align: right;
+    }
+
+    .arrow {
+      color: var(--text-muted);
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .copy-pill {
+      background: rgba(245, 158, 11, 0.16);
+      color: var(--transfer);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-family: "Cairo", sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--card-border);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="badge">BADR GROUP</div>
+      <h1>بيانات التواصل والروابط الرسمية</h1>
+      <p class="subtitle">مول بدر وفروعنا – الباجور، المنوفية</p>
+    </header>
+
+    <section class="section">
+      <div class="section-title">📞 أرقام الهواتف</div>
+      <div class="stack">
+        <a class="link-btn" href="tel:01050289969">
+          <div class="btn-main">
+            <div class="icon-box icon-phone">📞</div>
+            <div class="btn-text">
+              <span class="btn-title">المبيعات وواتساب</span>
+              <span class="btn-sub">01050289969</span>
+            </div>
+          </div>
+          <span class="arrow">←</span>
+        </a>
+
+        <a class="link-btn" href="tel:01096632259">
+          <div class="btn-main">
+            <div class="icon-box icon-phone">📞</div>
+            <div class="btn-text">
+              <span class="btn-title">الإدارة</span>
+              <span class="btn-sub">01096632259</span>
+            </div>
+          </div>
+          <span class="arrow">←</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">💸 التحويلات (انستا باي + كاش)</div>
+      <div class="stack">
+        <div class="link-btn">
+          <div class="btn-main">
+            <div class="icon-box icon-transfer">💸</div>
+            <div class="btn-text">
+              <span class="btn-title">الرقم المعتمد</span>
+              <span class="btn-sub" id="transfer-num">01004005994</span>
+            </div>
+          </div>
+          <button type="button" class="copy-pill" onclick="copyNum(this)">نسخ</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">💬 روابط واتساب المباشرة</div>
+      <div class="stack">
+        <a class="link-btn" href="https://wa.me/201050289969" target="_blank" rel="noopener noreferrer">
+          <div class="btn-main">
+            <div class="icon-box icon-wa">💬</div>
+            <div class="btn-text">
+              <span class="btn-title">تواصل مباشر</span>
+              <span class="btn-sub">01050289969</span>
+            </div>
+          </div>
+          <span class="arrow">←</span>
+        </a>
+
+        <a class="link-btn" href="https://wa.me/201050289969" target="_blank" rel="noopener noreferrer">
+          <div class="btn-main">
+            <div class="icon-box icon-wa">🏷️</div>
+            <div class="btn-text">
+              <span class="btn-title">استفسار عن أي عرض</span>
+              <span class="btn-sub">01050289969</span>
+            </div>
+          </div>
+          <span class="arrow">←</span>
+        </a>
+
+        <a class="link-btn" href="https://chat.whatsapp.com/GORfdUQlNyEGb4HmASPb8D?s=sw&p=a&iam=2" target="_blank" rel="noopener noreferrer">
+          <div class="btn-main">
+            <div class="icon-box icon-wa">👥</div>
+            <div class="btn-text">
+              <span class="btn-title">لينك الواتس 1</span>
+              <span class="btn-sub-rtl">انضم إلى جروب واتساب 1</span>
+            </div>
+          </div>
+          <span class="arrow">←</span>
+        </a>
+
+        <a class="link-btn" href="https://chat.whatsapp.com/KYJGbREmJp9FKiN0rnpJye?s=sh&p=a&iam=2" target="_blank" rel="noopener noreferrer">
+          <div class="btn-main">
+            <div class="icon-box icon-wa">👥</div>
+            <div class="btn-text">
+              <span class="btn-title">لينك الواتس 2</span>
+              <span class="btn-sub-rtl">انضم إلى جروب واتساب 2</span>
+            </div>
+          </div>
+          <span class="arrow">←</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">🔵 روابط فيسبوك</div>
+      <div class="stack">
+        <a class="link-btn" href="https://www.facebook.com/BadrGroupFoundation/?locale=ar_AR" target="_blank" rel="noopener noreferrer">
+          <div class="btn-main">
+            <div class="icon-box icon-fb">f</div>
+            <div class="btn-text">
+              <span class="btn-title">الصفحة الرسمية</span>
+              <span class="btn-sub-rtl">Badr Group Foundation</span>
+            </div>
+          </div>
+          <span class="arrow">←</span>
+        </a>
+
+        <a class="link-btn" href="https://www.facebook.com/BadrGroupFoundation2/" target="_blank" rel="noopener noreferrer">
+          <div class="btn-main">
+            <div class="icon-box icon-fb">f</div>
+            <div class="btn-text">
+              <span class="btn-title">صفحة فرع براند</span>
+              <span class="btn-sub-rtl">تابع أحدث العروض والموديلات</span>
+            </div>
+          </div>
+          <span class="arrow">←</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">🎵 روابط تيك توك</div>
+      <div class="stack">
+        <a class="link-btn" href="https://www.tiktok.com/@moolbadr" target="_blank" rel="noopener noreferrer">
+          <div class="btn-main">
+            <div class="icon-box icon-tiktok">♪</div>
+            <div class="btn-text">
+              <span class="btn-title">تيك توك</span>
+              <span class="btn-sub">@moolbadr</span>
+            </div>
+          </div>
+          <span class="arrow">←</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">📍 رابط الموقع</div>
+      <div class="stack">
+        <a class="link-btn" href="https://maps.app.goo.gl/KfoMwPwt4n5wvkxh7?g_st=ac" target="_blank" rel="noopener noreferrer">
+          <div class="btn-main">
+            <div class="icon-box icon-map">📍</div>
+            <div class="btn-text">
+              <span class="btn-title">موقع</span>
+              <span class="btn-sub-rtl">الباجور – فتح على خرائط جوجل</span>
+            </div>
+          </div>
+          <span class="arrow">←</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      جميع الحقوق محفوظة © BADR GROUP
+    </footer>
+  </main>
+
+  <script>
+    function copyNum(btn) {
+      navigator.clipboard.writeText("01004005994").then(function () {
+        btn.textContent = "تم النسخ ✓";
+        setTimeout(function () {
+          btn.textContent = "نسخ";
+        }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>
